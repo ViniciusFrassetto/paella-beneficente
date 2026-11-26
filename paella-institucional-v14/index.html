@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#D31712" />
+  <meta name="description" content="Paella Beneficente da ABADEUS. Conheça o evento, a causa e o aplicativo da Paella Beneficente." />
+  <meta property="og:title" content="Paella Beneficente | ABADEUS" />
+  <meta property="og:description" content="Todo mundo cabe nessa mesa. Conheça o evento beneficente da ABADEUS." />
+  <title>Paella Beneficente | ABADEUS</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="config.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="ic-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="ic-arrow-out" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></symbol>
+    <symbol id="ic-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></symbol>
+    <symbol id="ic-location" viewBox="0 0 24 24"><path d="M20 10c0 5.5-8 11-8 11S4 15.5 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="ic-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="ic-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4m8-4v4M3 10h18"/></symbol>
+    <symbol id="ic-heart" viewBox="0 0 24 24"><path d="M20.2 5a5.2 5.2 0 0 0-7.4 0L12 6l-.8-1A5.2 5.2 0 0 0 3.8 12.4L12 21l8.2-8.6A5.2 5.2 0 0 0 20.2 5Z"/></symbol>
+    <symbol id="ic-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="ic-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="ic-call" viewBox="0 0 24 24"><path d="m8 3 3 4-2 3a15 15 0 0 0 5 5l3-2 4 3-2 5c-9 1-17-7-16-16Z"/></symbol>
+    <symbol id="ic-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="ic-x" viewBox="0 0 24 24"><path d="M5 5 19 19M19 5 5 19"/></symbol>
+    <symbol id="ic-plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+  </svg>
+  <header class="header" id="inicio">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo" aria-label="ABADEUS Paella Beneficente, início">
+        <span class="logo__mark"><img src="assets/abadeus-logo.png" alt="" width="54" height="54" /></span>
+        <span class="logo__lockup"><strong>ABADEUS</strong><small>PAELLA BENEFICENTE</small></span>
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#evento">O evento</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#causa">A causa</a>
+        <a href="#aplicativo">Aplicativo</a>
+        <a href="#perguntas">FAQ</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <button type="button" class="header__download" data-app-download>
+        <svg class="icon"><use href="#ic-phone"/></svg>
+        Baixar app
+      </button>
+
+      <button id="menuButton" class="menu-button" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Abrir menu">
+        <svg class="icon menu-open"><use href="#ic-menu"/></svg>
+        <svg class="icon menu-close"><use href="#ic-x"/></svg>
+      </button>
+    </div>
+
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Menu para celular" inert>
+      <a href="#evento">O evento</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#causa">A causa</a>
+      <a href="#aplicativo">Aplicativo</a>
+      <a href="#perguntas">Perguntas frequentes</a>
+      <a href="#contato">Contato</a>
+      <button data-app-download type="button" class="mobile-menu__button">Baixar aplicativo</button>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero__backdrop" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__copy" data-reveal>
+          <p class="eyebrow">UMA INICIATIVA DA ABADEUS</p>
+          <h1 id="heroTitle">Todo mundo<br><span>cabe nessa</span><br><em>mesa.</em></h1>
+          <p class="hero__lead">A <strong>Paella Beneficente</strong> é uma ação especial da ABADEUS. Baixe o aplicativo para comprar seu ingresso para o evento, acompanhar as informações da edição e participar dessa iniciativa solidária em Criciúma.</p>
+
+          <div class="hero__actions">
+            <button type="button" class="btn btn--gold btn--large" data-app-download>
+              <svg class="icon"><use href="#ic-phone"/></svg>
+              <span>Baixar o app<small>Para comprar o ingresso do evento</small></span>
+            </button>
+            <a class="btn btn--ghost" href="#evento">Ver informações do evento</a>
+          </div>
+
+          <ul class="hero__highlights">
+            <li><svg class="icon"><use href="#ic-calendar"/></svg><span id="heroEventDate">27 de novembro de 2026</span></li>
+            <li><svg class="icon"><use href="#ic-clock"/></svg><span id="heroEventTime">Das 10h às 14h</span></li>
+            <li><svg class="icon"><use href="#ic-location"/></svg><span id="heroEventLocation">ABADEUS · Criciúma</span></li>
+          </ul>
+        </div>
+
+        <div class="hero__devices" aria-label="Mockups ilustrativos do site e do aplicativo" data-reveal>
+          <div class="laptop" aria-hidden="true">
+            <div class="laptop__lid">
+              <div class="laptop__camera"></div>
+              <div class="laptop__screen">
+                <div class="mock-browser">
+                  <span class="mock-browser__dots"><b></b><b></b><b></b></span>
+                  <span>Projeto do site institucional</span>
+                  <span>●</span>
+                </div>
+                <figure class="laptop-poster">
+                  <img src="assets/app-laptop-real.jpg" alt="Capturas reais do aplicativo exibidas no notebook" />
+                </figure>
+              </div>
+            </div>
+            <div class="laptop__base"></div>
+          </div>
+
+          <div class="mobile-device" aria-hidden="true">
+            <div class="mobile-device__glass">
+              <div class="mobile-device__island"></div>
+              <img class="mobile-device__screen-shot" src="assets/app-phone-screen.png" alt="Tela real do aplicativo exibida no celular" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section event-section" id="evento" aria-labelledby="eventTitle">
+      <div class="container event-layout">
+        <div class="section-heading" data-reveal>
+          <p class="overline">01 / O EVENTO</p>
+          <h2 id="eventTitle">Informações principais</h2>
+          <p>Uma experiência gastronômica e solidária organizada pela ABADEUS. O site apresenta o evento e o aplicativo, que já concentra a compra do ingresso e o acompanhamento da participação.</p>
+        </div>
+
+        <div class="event-grid">
+          <div class="event-cards" data-reveal>
+            <article class="info-card"><svg class="icon"><use href="#ic-calendar"/></svg><small>Data</small><strong id="eventDate">27 de novembro de 2026</strong><span id="eventWeekday">Sexta-feira</span></article>
+            <article class="info-card"><svg class="icon"><use href="#ic-clock"/></svg><small>Horário</small><strong id="eventTime">Das 10h às 14h</strong><span>Retirada no local do evento</span></article>
+            <article class="info-card"><svg class="icon"><use href="#ic-location"/></svg><small>Localização</small><strong id="eventLocation">ABADEUS · Criciúma</strong><span id="eventAddress">Rua Maria Salete de Oliveira, 422</span></article>
+            <a class="event-map-link" id="eventMap" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=ABADEUS%20Crici%C3%BAma">Ver localização no Google Maps <svg class="icon"><use href="#ic-arrow-out"/></svg></a>
+          </div>
+
+          <figure class="event-media" data-reveal>
+            <img src="assets/abadeus-paella-banner.png" alt="Banner oficial da Paella Beneficente da ABADEUS" loading="lazy" />
+            <figcaption>Imagem real utilizada como referência visual do evento.</figcaption>
+          </figure>
+        </div>
+
+        <div class="event-bottom" data-reveal>
+          <div class="event-bottom__note"><strong>Observação importante:</strong> a data e o horário acima foram mantidos com base no site de referência e devem ser confirmados pela organização antes da publicação final.</div>
+          <div class="event-bottom__countdown" id="countdownWrap"><span id="countdownLabel">FALTAM PARA O EVENTO</span><strong id="countdownValue">--d --h --m</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section steps-section" id="como-funciona" aria-labelledby="stepsTitle">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <p class="overline">02 / COMO FUNCIONA</p>
+          <h2 id="stepsTitle">Baixe o app e garanta sua participação.</h2>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card" data-reveal><span class="step-card__number">01</span><h3>Conheça o evento</h3><p>O site apresenta a proposta da Paella Beneficente, as informações da edição e a causa social da ABADEUS.</p></article>
+          <article class="step-card" data-reveal><span class="step-card__number">02</span><h3>Baixe o aplicativo</h3><p>O aplicativo é o canal principal para comprar o ingresso da Paella Beneficente, acompanhar a compra e acessar as informações do evento.</p></article>
+          <article class="step-card" data-reveal><span class="step-card__number">03</span><h3>Acompanhe tudo no celular</h3><p>O projeto do aplicativo reúne os detalhes da participação, com acesso rápido às informações da compra e do evento.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cause-section" id="causa" aria-labelledby="causeTitle">
+      <div class="container cause-layout">
+        <div class="cause-copy" data-reveal>
+          <p class="overline">03 / A CAUSA</p>
+          <h2 id="causeTitle">Mais do que uma refeição,<br>um gesto de transformação.</h2>
+          <p class="cause-copy__lead">A Paella Beneficente é uma ação que conecta voluntários, apoiadores e comunidade para fortalecer o trabalho social da ABADEUS.</p>
+          <p>O material do projeto descreve o site público como um espaço de apresentação da campanha, com informações do evento, da causa e do aplicativo, mantendo a compra e o acompanhamento detalhado para o sistema principal e para o app.</p>
+          <ul class="cause-list">
+            <li><svg class="icon"><use href="#ic-check"/></svg> divulgação clara do evento</li>
+            <li><svg class="icon"><use href="#ic-check"/></svg> apresentação institucional da ABADEUS</li>
+            <li><svg class="icon"><use href="#ic-check"/></svg> destaque para o aplicativo do evento</li>
+          </ul>
+          <a class="text-link" href="https://www.abadeus.org.br/" target="_blank" rel="noopener noreferrer">Conheça o trabalho da ABADEUS <svg class="icon"><use href="#ic-arrow-out"/></svg></a>
+        </div>
+
+        <div class="photo-stack" data-reveal>
+          <figure class="photo-card photo-card--large"><img src="https://www.meromidia.com.br/uploads/blog_posts/1810/thumb-800-0/de03c4a8fda869df89bfeabccdabc8bd.jpg" alt="Equipe reunida na 17ª Paella do Bem ABADEUS" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='assets/abadeus-equipe-paella.png';this.alt='Imagem de reserva'" loading="lazy" /></figure>
+          <figure class="photo-card photo-card--small"><img src="https://files.bewezy.com/thumbs/767/511/89ff7a7ebc87f76f9c7a3b2256958401/7-edicao-paella-beneficente-abadeus-foi-um-sucesso-637.jpg" alt="Voluntários servindo paella na 7ª edição" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='assets/voluntario-paella.png';this.alt='Imagem de reserva'" loading="lazy" /></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section app-section" id="aplicativo" aria-labelledby="appTitle">
+      <div class="container app-layout">
+        <div class="app-copy" data-reveal>
+          <p class="overline">04 / O APLICATIVO</p>
+          <h2 id="appTitle">Toda a experiência<br>na palma da mão.</h2>
+          <p>O aplicativo é o principal ponto de acesso da Paella Beneficente. Por ele, o público pode comprar o ingresso do evento, visualizar detalhes da edição e acompanhar a própria participação. Neste site, mostramos capturas reais dessas telas.</p>
+          <div class="app-benefits">
+            <span><svg class="icon"><use href="#ic-check"/></svg> Cardápio e pedidos</span>
+            <span><svg class="icon"><use href="#ic-check"/></svg> Acompanhamento de status</span>
+            <span><svg class="icon"><use href="#ic-check"/></svg> Retirada com QR Code</span>
+          </div>
+          <div class="store-buttons">
+            <button class="store-choice" type="button" data-app-download data-platform="android"><span class="store-choice__mark">▶</span><span><small>DISPONÍVEL NO</small><strong>Google Play</strong></span></button>
+            <button class="store-choice" type="button" data-app-download data-platform="ios"><span class="store-choice__mark store-choice__mark--apple">A</span><span><small>DISPONÍVEL NA</small><strong>App Store</strong></span></button>
+          </div>
+          <p class="app-copy__footnote">Nesta demonstração do site institucional, os botões de loja podem ser conectados aos links oficiais do aplicativo.</p>
+        </div>
+
+        <div class="preview" data-reveal>
+          <div class="preview__header"><span>PRÉVIA DO APLICATIVO</span><span>01 / 01</span></div>
+          <div class="preview__tabs" role="tablist" aria-label="Telas demonstrativas do aplicativo">
+            <button class="preview-tab is-active" type="button" id="tab-doacoes" role="tab" aria-selected="true" aria-controls="previewPanel" data-screen="doacoes">Doações</button>
+          </div>
+          <div class="preview__body">
+            <div class="preview-phone">
+              <div class="preview-phone__notch"></div>
+              <div class="preview-phone__screen" id="previewPanel" role="tabpanel" aria-labelledby="tab-doacoes" aria-live="polite"></div>
+            </div>
+          </div>
+          <div class="preview__footer"><span id="previewDescription">Prévia ilustrativa da tela de doações do aplicativo.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery-section" aria-labelledby="galleryTitle">
+      <div class="container gallery-layout">
+        <div class="section-heading" data-reveal>
+          <p class="overline">05 / ATMOSFERA DO EVENTO</p>
+          <h2 id="galleryTitle">Gastronomia e solidariedade</h2>
+          <p>Gastronomia, solidariedade e união em torno de uma causa maior.</p>
+        </div>
+        <div class="gallery-grid" data-reveal>
+          <figure class="gallery-grid__wide"><img src="https://files.bewezy.com/thumbs/767/511/89ff7a7ebc87f76f9c7a3b2256958401/1316432575paella10.jpg" alt="Participantes sendo servidos na Paella Beneficente de 2011" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='assets/familia-evento.png';this.alt='Imagem de reserva'" loading="lazy" /></figure>
+          <figure><img src="https://www.meromidia.com.br/uploads/ckeditor/40bc2fd44e1a2a718718edc3851e8eec.jpg" alt="Entrega dos kits da Paella do Bem de 2025" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='assets/evento-noite.png';this.alt='Imagem de reserva'" loading="lazy" /></figure>
+          <figure><img src="https://www.meromidia.com.br/uploads/ckeditor/dcef2606d9dc6c57283a2b7bc7e9f955.jpeg" alt="Panelas de paella da campanha beneficente" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='assets/hero-paella-bg.png';this.alt='Imagem de reserva'" loading="lazy" /></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq-section" id="perguntas" aria-labelledby="faqTitle">
+      <div class="container faq-layout">
+        <div class="section-heading" data-reveal>
+          <p class="overline">06 / PERGUNTAS FREQUENTES</p>
+          <h2 id="faqTitle">Dúvidas frequentes</h2>
+          <p>Reunimos as respostas principais sobre a edição demonstrativa e sobre o papel do aplicativo no projeto.</p>
+        </div>
+
+        <div class="faq-items" data-reveal>
+          <details class="faq-item" open>
+            <summary>Quando será a Paella Beneficente? <svg class="icon"><use href="#ic-plus"/></svg></summary>
+            <p id="faqDateText">O site de exemplo informa 27 de novembro de 2026, das 10h às 14h. Essa data é usada aqui para demonstração e ainda precisa de validação da ABADEUS.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Onde será o evento? <svg class="icon"><use href="#ic-plus"/></svg></summary>
+            <p id="faqPlaceText">O endereço mostrado nesta prévia é a sede da ABADEUS, na Rua Maria Salete de Oliveira, 422, bairro Cristo Redentor, Criciúma (SC). Consulte o mapa acima e confirme o local de retirada com a organização.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Como faço para participar? <svg class="icon"><use href="#ic-plus"/></svg></summary>
+            <p>Este site é institucional e de divulgação. O fluxo prático fica concentrado no aplicativo, onde o público pode acompanhar as informações e realizar a compra do ingresso.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Por que baixar o aplicativo? <svg class="icon"><use href="#ic-plus"/></svg></summary>
+            <p>O aplicativo reúne as informações do evento e é o canal indicado para comprar o ingresso da Paella Beneficente com mais praticidade.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta" aria-labelledby="ctaTitle">
+      <div class="container final-cta__inner" data-reveal>
+        <div>
+          <p class="overline overline--light">07 / BAIXE O APP</p>
+          <h2 id="ctaTitle">Acompanhe essa iniciativa<br>de um jeito simples.</h2>
+          <p>Baixe o aplicativo para comprar o ingresso da Paella Beneficente e acompanhar as informações do evento.</p>
+        </div>
+        <div class="final-cta__right">
+          <button type="button" data-app-download class="btn btn--gold btn--large final-cta__button"><svg class="icon"><use href="#ic-phone"/></svg><span>Baixar o app<small>Android e iOS</small></span></button>
+          <div class="store-platforms"><span>Google Play</span><span>App Store</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contato">
+    <div class="container footer__grid">
+      <div class="footer__about">
+        <a class="footer__brand" href="#inicio"><span class="footer__brand-mark"><img src="assets/abadeus-logo.png" alt="" width="54" height="54" /></span><span class="logo__lockup"><strong>ABADEUS</strong><small>PAELLA BENEFICENTE</small></span></a>
+        <p>Todo mundo cabe nessa mesa.<br>Uma iniciativa da ABADEUS, Centro de Inovação Social.</p>
+        <a href="https://www.abadeus.org.br/" target="_blank" rel="noopener noreferrer" class="footer__official">Site oficial da ABADEUS ↗</a>
+      </div>
+
+      <div class="footer__links">
+        <h3>Navegação</h3>
+        <a href="#evento">O evento</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#causa">A causa</a>
+        <a href="#aplicativo">Aplicativo</a>
+        <a href="#perguntas">Perguntas frequentes</a>
+      </div>
+
+      <div class="footer__contacts">
+        <h3>Fale com a ABADEUS</h3>
+        <a id="contactPhone" href="tel:+554834622080"><svg class="icon"><use href="#ic-call"/></svg><span>(48) 3462-2080</span></a>
+        <a id="contactEmail" href="mailto:contato@abadeus.com.br"><svg class="icon"><use href="#ic-mail"/></svg><span>contato@abadeus.com.br</span></a>
+        <a id="contactMap" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&amp;query=ABADEUS%20Crici%C3%BAma"><svg class="icon"><use href="#ic-location"/></svg><span>Rua Maria Salete de Oliveira, 422<br>Cristo Redentor · Criciúma / SC</span></a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="currentYear">2026</span> Paella Beneficente · ABADEUS.</span>
+      <span>Projeto institucional da Paella Beneficente.</span>
+      <a href="#inicio">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <dialog id="appDialog" class="app-dialog" aria-labelledby="dialogTitle">
+    <div class="app-dialog__icon"><svg class="icon"><use href="#ic-phone"/></svg></div>
+    <button class="app-dialog__close" id="closeDialog" type="button" aria-label="Fechar"><svg class="icon"><use href="#ic-x"/></svg></button>
+    <span class="app-dialog__eyebrow">PAELLA BENEFICENTE</span>
+    <h2 id="dialogTitle">Acesse o<br><em>aplicativo.</em></h2>
+    <p>Nesta prévia do site, os botões podem ser conectados aos links oficiais do aplicativo nas lojas Android e iOS.</p>
+    <button id="dialogOk" type="button" class="btn btn--dark">Entendi</button>
+  </dialog>
+</body>
+</html>
